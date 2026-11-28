@@ -1,6 +1,7 @@
 
 import React, { FC, useContext } from 'react';
 import styled from '@emotion/styled';
+import { keyframes } from '@emotion/react';
 import TitleCard from '../components/title-card';
 import TextFrame from '../components/text-frame';
 import LinkSquare from '../components/link-square';
@@ -29,11 +30,41 @@ const ProjectImgContainer = styled.div`
   padding: 20rem;
 `;
 
+const TILT = 'perspective(300rem) rotateY(-14deg) rotateX(6deg)';
+
+const float = keyframes`
+  0%, 100% { transform: ${TILT} translateY(0); }
+  50% { transform: ${TILT} translateY(-3rem); }
+`;
+
+// The project icon "pops out" in 3D: white pixel outline (readable on the night
+// sky), a hard extruded shadow, a slight tilt and a gentle float. On hover it
+// turns to face the viewer.
 const ProjectImg = styled.img`
   width: 100%;
   height: 100%;
   object-fit: contain; /* fits wide logos (like 2048) as well as square ones */
   image-rendering: pixelated;
+
+  filter:
+    drop-shadow(1rem 0 0 var(--white))
+    drop-shadow(-1rem 0 0 var(--white))
+    drop-shadow(0 1rem 0 var(--white))
+    drop-shadow(0 -1rem 0 var(--white))
+    drop-shadow(2rem 2rem 0 rgb(0, 0, 0, 0.35))
+    drop-shadow(2rem 2rem 0 rgb(0, 0, 0, 0.35));
+  transform: ${TILT};
+  animation: ${float} 3s ease-in-out infinite;
+  transition: transform 0.2s;
+
+  &:hover {
+    animation-play-state: paused;
+    transform: perspective(300rem) rotateY(0deg) rotateX(0deg) scale(1.06);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 `;
 
 const TitleCardContainer = styled.div`
@@ -73,7 +104,6 @@ const CombinedLinkStackContainer = styled.div`
 const ProjectImgContainerPortrait = styled.div`
   height: 50rem;
   margin: 15rem;
-  padding: 8rem;
   display: flex;
   justify-content: center;
 `;
@@ -83,7 +113,7 @@ const ProjectDetails: FC<{project: Project}> = ({ project }) => {
 
   return landscape ? (
     <LandscapeContainer>
-      <ProjectImgContainer className="grid-panel">
+      <ProjectImgContainer>
         <ProjectImg src={project.img} />
       </ProjectImgContainer>
 
@@ -115,7 +145,7 @@ const ProjectDetails: FC<{project: Project}> = ({ project }) => {
         </Stack>
       </CombinedLinkStackContainer>
 
-      <ProjectImgContainerPortrait className="grid-panel">
+      <ProjectImgContainerPortrait>
         <ProjectImg src={project.img} />
       </ProjectImgContainerPortrait>
 
