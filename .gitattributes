@@ -1,0 +1,7 @@
+# Keep LF line endings: the ESLint config (google style) rejects CRLF.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
+*.TTF binary
+*.ico binary
