@@ -16,5 +16,3 @@ On Windows PowerShell: `$env:NODE_OPTIONS='--openssl-legacy-provider'; npm start
 ## Deploy
 
 `npm run deploy` builds the site and publishes it to the `gh-pages` branch.
-
-Based on the open-source site by [hayeselnut](https://github.com/hayeselnut).
