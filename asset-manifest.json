@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/static/css/main.237474a6.chunk.css",
+    "main.js": "/static/js/main.eddda509.chunk.js",
+    "main.js.map": "/static/js/main.eddda509.chunk.js.map",
+    "runtime-main.js": "/static/js/runtime-main.e69bd0df.js",
+    "runtime-main.js.map": "/static/js/runtime-main.e69bd0df.js.map",
+    "static/js/2.cd101631.chunk.js": "/static/js/2.cd101631.chunk.js",
+    "static/js/2.cd101631.chunk.js.map": "/static/js/2.cd101631.chunk.js.map",
+    "static/js/3.5baa8370.chunk.js": "/static/js/3.5baa8370.chunk.js",
+    "static/js/3.5baa8370.chunk.js.map": "/static/js/3.5baa8370.chunk.js.map",
+    "index.html": "/index.html",
+    "static/css/main.237474a6.chunk.css.map": "/static/css/main.237474a6.chunk.css.map",
+    "static/js/2.cd101631.chunk.js.LICENSE.txt": "/static/js/2.cd101631.chunk.js.LICENSE.txt",
+    "static/media/index.css": "/static/media/pokemondppt.d900fa5a.ttf",
+    "static/media/anubhav.f59bae7e.png": "/static/media/anubhav.f59bae7e.png",
+    "static/media/citadels-logo.76238de4.png": "/static/media/citadels-logo.76238de4.png",
+    "static/media/citadels-sprite.d448ab5f.png": "/static/media/citadels-sprite.d448ab5f.png",
+    "static/media/codeforces-logo.141bac2b.png": "/static/media/codeforces-logo.141bac2b.png",
+    "static/media/codeforces-sprite.f0da27e8.png": "/static/media/codeforces-sprite.f0da27e8.png",
+    "static/media/da-logo.e00a2604.png": "/static/media/da-logo.e00a2604.png",
+    "static/media/imc-logo.631979a8.png": "/static/media/imc-logo.631979a8.png",
+    "static/media/pointerpro-logo.f3530f25.png": "/static/media/pointerpro-logo.f3530f25.png",
+    "static/media/pointerpro-sprite.99bb2ea0.png": "/static/media/pointerpro-sprite.99bb2ea0.png",
+    "static/media/server-logo.232e557b.png": "/static/media/server-logo.232e557b.png",
+    "static/media/server-sprite.c13dd634.png": "/static/media/server-sprite.c13dd634.png",
+    "static/media/ttd-logo.491dbfc4.png": "/static/media/ttd-logo.491dbfc4.png"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.e69bd0df.js",
+    "static/js/2.cd101631.chunk.js",
+    "static/css/main.237474a6.chunk.css",
+    "static/js/main.eddda509.chunk.js"
+  ]
+}
